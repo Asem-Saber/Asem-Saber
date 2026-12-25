@@ -12,7 +12,7 @@
   <a href="https://portfolio-eight-flax-73.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://drive.google.com/file/d/1GYynlkT5ZmsjbQ5TPo6MvVPOmrnnyIre/view?usp=sharing" target="_blank">
+  <a href="https://drive.google.com/file/d/1NcHLbotRyvjXBR01o84OaZpLLJkZm-Xy/view?usp=sharing" target="_blank">
     <img src="https://img.shields.io/badge/Resume-8B5CF6?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" />
   </a>
   <a href="https://www.linkedin.com/in/asem-saber" target="_blank">
